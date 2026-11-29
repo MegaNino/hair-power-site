@@ -3,66 +3,103 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Hair Power | Hair Salon in Northeast Calgary</title>
-<meta name="description" content="Hair Power is a friendly hair salon at 1440 52 St NE #180, Calgary. Haircuts, colour, highlights and styling. Call (403) 272-3775.">
+<title>Hair Power | Hair Salon in Northeast Calgary | Open 7 Days</title>
+<meta name="description" content="Hair Power is a friendly, lively hair salon at 1440 52 St NE #180, Calgary. Cuts, colour, highlights, blowouts and updos. Open 7 days. Call (403) 272-3775.">
+<meta property="og:title" content="Hair Power | Hair Salon in Northeast Calgary">
+<meta property="og:description" content="Great hair, good people, fair prices. Open 7 days in TransCanada Centre, 52 St NE.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HairSalon","name":"Hair Power","telephone":"+1-403-272-3775","address":{"@type":"PostalAddress","streetAddress":"1440 52 St NE #180","addressLocality":"Calgary","addressRegion":"AB","postalCode":"T2A 4T8","addressCountry":"CA"},"geo":{"@type":"GeoCoordinates","latitude":51.06367,"longitude":-113.9561},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"19:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"17:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"10:00","closes":"15:00"}]}</script>
 <style>
-:root{--indigo:#27255F;--indigo-2:#35338A;--sun:#F4C542;--lav:#ECEAF7;--ink:#17152B;--muted:#5C5A78;--white:#fff;--line:#D9D6EE}
+:root{--indigo:#27255F;--indigo2:#35338A;--sun:#F4C542;--lav:#ECEAF7;--ink:#17152B;--muted:#5C5A78;--line:#D9D6EE}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
-body{margin:0;font:400 17px/1.6 "Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--white);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth}
+body{margin:0;font:400 17px/1.6 "Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#fff}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--sun);outline-offset:3px}
 h1,h2,h3{font-family:"Bricolage Grotesque",Arial Black,system-ui,sans-serif;margin:0;line-height:1.02;letter-spacing:-.02em}
 .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
 .note{background:var(--ink);color:#fff;text-align:center;font-size:.85rem;padding:8px 12px}
-
-.top{background:var(--indigo);color:#fff;padding-top:env(safe-area-inset-top,0px)}
-header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
-.logo{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:1.5rem;text-decoration:none;letter-spacing:-.02em}
+.top{background:var(--indigo);color:#fff;position:relative;overflow:hidden}
+.top:before{content:"";position:absolute;right:-120px;top:-120px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,var(--indigo2) 0 55%,transparent 56%)}
+.top:after{content:"";position:absolute;left:-90px;bottom:-140px;width:340px;height:340px;border-radius:50%;border:44px solid rgba(244,197,66,.16)}
+.top .wrap{position:relative;z-index:1}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 0;gap:20px}
+.logo{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:1.55rem;text-decoration:none}
+nav{display:flex;gap:26px;font-size:.95rem}
+nav a{text-decoration:none;color:#DAD8F5}
+nav a:hover{color:#fff}
 .btn{display:inline-block;padding:14px 26px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--sun);background:var(--sun);color:var(--ink)}
 .btn.out{background:transparent;color:#fff;border-color:#fff}
 .btn:hover{transform:translateY(-1px)}
-.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;padding:48px 0 84px;align-items:end}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;padding:40px 0 84px;align-items:end}
+.pill{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.12);border-radius:999px;padding:8px 16px;font-size:.92rem;margin-bottom:22px}
+.dot{width:10px;height:10px;border-radius:50%;background:#7C7A9E}
+.dot.on{background:#46D17B;box-shadow:0 0 0 4px rgba(70,209,123,.25)}
 .hero h1{font-size:clamp(3rem,8vw,6.2rem);font-weight:800}
-.hero p{font-size:1.2rem;max-width:34ch;margin:22px 0 32px;color:#DAD8F5}
+.hero h1 em{font-style:normal;color:var(--sun)}
+.hero p{font-size:1.2rem;max-width:36ch;margin:22px 0 30px;color:#DAD8F5}
 .cta{display:flex;gap:12px;flex-wrap:wrap}
-.card{background:var(--white);color:var(--ink);border-radius:24px;padding:30px}
-.card .big{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:4.2rem;line-height:1;color:var(--indigo)}
-.card .stars{color:#D9A400;letter-spacing:3px;margin:6px 0 2px}
+.card{background:#fff;color:var(--ink);border-radius:24px;padding:28px}
+.big{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:4.2rem;line-height:1;color:var(--indigo)}
+.stars{color:#D9A400;letter-spacing:3px;margin:6px 0 2px}
 .card p{margin:0;color:var(--muted);font-size:.98rem}
-.card hr{border:0;border-top:1px solid var(--line);margin:20px 0}
-.card .row{display:flex;justify-content:space-between;gap:16px;font-size:.98rem;padding:3px 0}
-.card .row b{font-weight:600}
-
+.card hr{border:0;border-top:1px solid var(--line);margin:18px 0}
+.row{display:flex;justify-content:space-between;gap:16px;padding:3px 0;font-size:.98rem}
+.row b{font-weight:600;text-align:right}
+.strip{background:var(--sun);color:var(--ink);overflow:hidden;white-space:nowrap;padding:14px 0;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:1.25rem}
+.strip div{display:inline-block;animation:slide 28s linear infinite}
+@keyframes slide{to{transform:translateX(-50%)}}
 section{padding:84px 0}
 h2{font-size:clamp(2rem,4.6vw,3.4rem);font-weight:800;margin-bottom:12px}
-.sub{color:var(--muted);max-width:46ch;margin:0 0 40px}
-.svc{border-top:2px solid var(--ink)}
-.svc div{display:grid;grid-template-columns:1fr 1.2fr;gap:24px;padding:26px 0;border-bottom:1px solid var(--line);align-items:baseline}
-.svc h3{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:600}
-.svc p{margin:0;color:var(--muted)}
-.team{background:var(--lav)}
-.names{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.person{background:var(--white);border-radius:20px;padding:26px;min-height:190px;display:flex;flex-direction:column;justify-content:flex-end;border-bottom:6px solid var(--sun)}
-.person h3{font-size:2rem;font-weight:800}
-.person p{margin:6px 0 0;color:var(--muted);font-size:.95rem}
+.sub{color:var(--muted);max-width:48ch;margin:0 0 40px}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.s{border:2px solid var(--ink);border-radius:22px;padding:26px}
+.s:nth-child(2n){background:var(--lav);border-color:var(--lav)}
+.s h3{font-size:1.6rem;font-weight:600;margin-bottom:8px}
+.s p{margin:0;color:var(--muted);font-size:.98rem}
+.s svg{width:34px;height:34px;margin-bottom:14px;stroke:var(--indigo);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.lav{background:var(--lav)}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.p{background:#fff;border-radius:22px;padding:26px;border-bottom:6px solid var(--sun)}
+.av{width:64px;height:64px;border-radius:50%;background:var(--indigo);color:var(--sun);display:grid;place-items:center;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:1.8rem;margin-bottom:46px}
+.p h3{font-size:2rem;font-weight:800}
+.p p{margin:6px 0 0;color:var(--muted);font-size:.96rem}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:2px solid var(--ink)}
+.why div{padding:26px 22px 26px 0}
+.why b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:1.5rem;font-weight:800;margin-bottom:6px}
+.why span{color:var(--muted);font-size:.96rem}
+.tiny{font-size:.85rem;color:var(--muted);margin-top:18px}
+.hrs{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+table{width:100%;border-collapse:collapse}
+td{padding:14px 0;border-bottom:1px solid var(--line)}
+td:last-child{text-align:right;font-weight:600}
+tr.today td{background:var(--sun);padding-left:14px;padding-right:14px;border-radius:0;font-weight:700}
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font-weight:600;font-size:1.08rem}
+details p{margin:10px 0 0;color:var(--muted)}
 .visit{background:var(--indigo);color:#fff;border-radius:28px;padding:56px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
 .visit h2{color:#fff}
 .visit p{margin:0 0 6px;color:#DAD8F5}
-.visit a.l{display:block;font-weight:600;font-size:1.25rem;text-decoration:none;color:#fff;margin:4px 0}
+.visit a.l{display:block;font-weight:600;font-size:1.3rem;text-decoration:none;color:#fff;margin:4px 0}
 footer{padding:32px 0 56px;color:var(--muted);font-size:.9rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-@media(max-width:820px){
- .hero,.visit{grid-template-columns:1fr}
+.bar{display:none}
+@media(max-width:860px){
+ nav{display:none}
+ .hero,.visit,.hrs{grid-template-columns:1fr}
  .hero{gap:32px;padding-bottom:56px}
- .svc div{grid-template-columns:1fr;gap:6px}
- .names{grid-template-columns:1fr}
+ .svc,.team{grid-template-columns:1fr}
+ .why{grid-template-columns:1fr 1fr}
  .visit{padding:34px 26px}
  section{padding:60px 0}
+ .av{margin-bottom:22px}
+ body{padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+ .bar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:9;padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));background:#fff;border-top:1px solid var(--line)}
+ .bar a{flex:1;text-align:center;padding:14px;border-radius:999px;font-weight:600;text-decoration:none;background:var(--indigo);color:#fff}
+ .bar a+a{background:var(--sun);color:var(--ink)}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.strip div{animation:none}.btn:hover{transform:none}}
 </style>
 </head>
 <body>
@@ -71,12 +108,14 @@ footer{padding:32px 0 56px;color:var(--muted);font-size:.9rem;display:flex;justi
  <div class="wrap">
   <header>
    <a class="logo" href="#">Hair Power</a>
+   <nav aria-label="Main"><a href="#services">Services</a><a href="#stylists">Stylists</a><a href="#hours">Hours</a><a href="#visit">Visit</a></nav>
    <a class="btn" href="tel:+14032723775">Call now</a>
   </header>
   <div class="hero">
    <div>
-    <h1>Great hair. Good people. Fair prices.</h1>
-    <p>A friendly salon in northeast Calgary for cuts, colour and styling. Call to book your spot.</p>
+    <div class="pill"><span class="dot" id="dot"></span><span id="status">Open 7 days a week</span></div>
+    <h1>Great hair. Good people. <em>Fair prices.</em></h1>
+    <p>Your friendly stylists in northeast Calgary. Cuts, colour, highlights and styling, seven days a week.</p>
     <div class="cta">
      <a class="btn" href="tel:+14032723775">Call (403) 272-3775</a>
      <a class="btn out" href="https://www.google.com/maps/search/?api=1&query=Hair+Power+1440+52+St+NE+%23180+Calgary" target="_blank" rel="noopener">Get directions</a>
@@ -85,37 +124,82 @@ footer{padding:32px 0 56px;color:var(--muted);font-size:.9rem;display:flex;justi
    <div class="card">
     <div class="big">4.8</div>
     <div class="stars" aria-hidden="true">★★★★★</div>
-    <p>Rated by 562 clients on Google</p>
+    <p>From 560+ Google reviews</p>
     <hr>
-    <div class="row"><span>Where</span><b>1440 52 St NE #180</b></div>
+    <div class="row"><span>Where</span><b>TransCanada Centre, 52 St NE</b></div>
+    <div class="row"><span>Suite</span><b>#180</b></div>
     <div class="row"><span>Phone</span><b>(403) 272-3775</b></div>
    </div>
   </div>
  </div>
 </div>
 
+<div class="strip" aria-hidden="true"><div>CUTS ✦ COLOUR ✦ HIGHLIGHTS ✦ BLOWOUTS ✦ UPDOS ✦ BANGS ✦ CUTS ✦ COLOUR ✦ HIGHLIGHTS ✦ BLOWOUTS ✦ UPDOS ✦ BANGS ✦ CUTS ✦ COLOUR ✦ HIGHLIGHTS ✦ BLOWOUTS ✦ UPDOS ✦ BANGS ✦ CUTS ✦ COLOUR ✦ HIGHLIGHTS ✦ BLOWOUTS ✦ UPDOS ✦ BANGS ✦&nbsp;</div></div>
+
 <main>
  <section id="services">
   <div class="wrap">
    <h2>What we do</h2>
-   <p class="sub">Tell your stylist what you want. They listen, then deliver.</p>
+   <p class="sub">Tell your stylist what you want. They listen first, then deliver.</p>
    <div class="svc">
-    <div><h3>Haircuts</h3><p>Clean, precise cuts, from a simple trim to a full restyle.</p></div>
-    <div><h3>Colour and highlights</h3><p>Fresh colour and highlights that suit your hair and your lifestyle.</p></div>
-    <div><h3>Bangs and styling</h3><p>Curtain bangs, shaping and finishing touches.</p></div>
-    <div><h3>Blowouts</h3><p>A polished finish for work, events or just because.</p></div>
+    <div class="s"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg><h3>Haircuts</h3><p>Consistent, precise cuts. Trims for long hair, short crops, and full restyles.</p></div>
+    <div class="s"><svg viewBox="0 0 24 24"><path d="M12 3c3 4 6 6.5 6 10a6 6 0 0 1-12 0c0-3.5 3-6 6-10Z"/></svg><h3>Colour and highlights</h3><p>Fresh colour and highlights that look good grown out, too.</p></div>
+    <div class="s"><svg viewBox="0 0 24 24"><path d="M3 9c3-3 6 3 9 0s6 3 9 0M3 15c3-3 6 3 9 0s6 3 9 0"/></svg><h3>Blowouts</h3><p>A smooth, polished finish for work, events or a night out.</p></div>
+    <div class="s"><svg viewBox="0 0 24 24"><path d="M12 3v4M8 5l1.5 3M16 5l-1.5 3"/><circle cx="12" cy="14" r="6"/></svg><h3>Updos</h3><p>Styled up for weddings, grads and special occasions.</p></div>
+    <div class="s"><svg viewBox="0 0 24 24"><path d="M4 4c4 1 5 6 8 8M20 4c-4 1-5 6-8 8M12 12v8"/></svg><h3>Bangs and shaping</h3><p>Curtain bangs and face-framing cuts, done to suit you.</p></div>
+    <div class="s"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 11c0 5.500-7 10-7 10Z"/></svg><h3>Advice that lasts</h3><p>Ask us how to keep your hair healthy between visits.</p></div>
    </div>
   </div>
  </section>
 
- <section class="team" id="team">
+ <section class="lav" id="stylists">
   <div class="wrap">
-   <h2>Meet the team</h2>
-   <p class="sub">Clients ask for their stylist by name. Here are some of them.</p>
-   <div class="names">
-    <div class="person"><h3>Sam</h3><p>Stylist</p></div>
-    <div class="person"><h3>Ghada</h3><p>Stylist</p></div>
-    <div class="person"><h3>Andrew</h3><p>Stylist</p></div>
+   <h2>Ask for your stylist</h2>
+   <p class="sub">Clients here come back for the same stylist for years. Meet some of the team.</p>
+   <div class="team">
+    <div class="p"><div class="av">S</div><h3>Sam</h3><p>Cuts, highlights and blowouts. Known for listening to exactly what you want.</p></div>
+    <div class="p"><div class="av">A</div><h3>Andrew</h3><p>Cuts and styling, with an eye for detail and what suits you.</p></div>
+    <div class="p"><div class="av">G</div><h3>Ghada</h3><p>Styling and colour, with a following of regular clients.</p></div>
+   </div>
+   <p class="tiny">Call to book with the stylist you prefer.</p>
+  </div>
+ </section>
+
+ <section>
+  <div class="wrap">
+   <h2>Why clients stay</h2>
+   <p class="sub">What people keep saying in over 560 Google reviews.</p>
+   <div class="why">
+    <div><b>Consistent</b><span>The same great cut, visit after visit.</span></div>
+    <div><b>Friendly</b><span>A lively, welcoming room with good vibes.</span></div>
+    <div><b>Fair prices</b><span>Quality work without the downtown price tag.</span></div>
+    <div><b>Worth the drive</b><span>Clients come from across the city, and stay for years.</span></div>
+   </div>
+   <p class="tiny">Themes summarised from public Google reviews.</p>
+  </div>
+ </section>
+
+ <section class="lav" id="hours">
+  <div class="wrap hrs">
+   <div>
+    <h2>Open seven days</h2>
+    <p class="sub">Weekdays after work, Saturdays and Sundays too. Call to check before you come.</p>
+    <table id="tbl">
+     <tr data-d="1"><td>Monday</td><td>9 am - 7 pm</td></tr>
+     <tr data-d="2"><td>Tuesday</td><td>9 am - 7 pm</td></tr>
+     <tr data-d="3"><td>Wednesday</td><td>9 am - 7 pm</td></tr>
+     <tr data-d="4"><td>Thursday</td><td>9 am - 7 pm</td></tr>
+     <tr data-d="5"><td>Friday</td><td>9 am - 7 pm</td></tr>
+     <tr data-d="6"><td>Saturday</td><td>9 am - 5 pm</td></tr>
+     <tr data-d="0"><td>Sunday</td><td>10 am - 3 pm</td></tr>
+    </table>
+   </div>
+   <div>
+    <h2 style="font-size:2rem;margin-bottom:8px">Quick answers</h2>
+    <details><summary>Do I need an appointment?</summary><p>Call us and we will find you a time. If you are short on notice, ask whether there is a spot today.</p></details>
+    <details><summary>Where are you?</summary><p>Suite 180 in TransCanada Centre, 1440 52 St NE, in northeast Calgary.</p></details>
+    <details><summary>Can I ask for a specific stylist?</summary><p>Yes. Tell us who you would like when you call.</p></details>
+    <details><summary>Do you do colour and highlights?</summary><p>Yes. Describe what you want and we will talk you through the options.</p></details>
    </div>
   </div>
  </section>
@@ -140,11 +224,24 @@ footer{padding:32px 0 56px;color:var(--muted);font-size:.9rem;display:flex;justi
  </section>
 </main>
 
-<div class="wrap">
- <footer>
-  <span>© 2026 Hair Power, Calgary</span>
-  <span>Design preview by Quadrix Digital Studios</span>
- </footer>
-</div>
+<div class="wrap"><footer><span>© 2026 Hair Power, Calgary</span><span>Design preview by Quadrix Digital Studios</span></footer></div>
+<div class="bar"><a href="tel:+14032723775">Call</a><a href="https://www.google.com/maps/search/?api=1&query=Hair+Power+1440+52+St+NE+%23180+Calgary" target="_blank" rel="noopener">Directions</a></div>
+
+<script>
+(function(){
+ try{
+  var H={0:[10,15],1:[9,19],2:[9,19],3:[9,19],4:[9,19],5:[9,19],6:[9,17]};
+  var M={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6};
+  var o={};
+  new Intl.DateTimeFormat("en-CA",{timeZone:"America/Edmonton",weekday:"short",hour:"numeric",minute:"numeric",hourCycle:"h23"}).formatToParts(new Date()).forEach(function(p){o[p.type]=p.value});
+  var d=M[o.weekday],t=(+o.hour%24)+(+o.minute)/60,h=H[d];
+  var open=t>=h[0]&&t<h[1];
+  var f=function(x){return (x>12?x-12:x)+(x>=12?" pm":" am")};
+  document.getElementById("status").textContent=open?"Open now, until "+f(h[1]):"Closed now. Open 7 days a week";
+  if(open)document.getElementById("dot").className="dot on";
+  var r=document.querySelector('#tbl tr[data-d="'+d+'"]');if(r)r.className="today";
+ }catch(e){}
+})();
+</script>
 </body>
 </html>

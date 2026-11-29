@@ -9,7 +9,7 @@
 <meta property="og:description" content="Great hair, good people, fair prices. Cuts, colour, perms and straightening for everyone. Open 7 days.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"HairSalon","name":"Hair Power","telephone":"+1-403-272-3775","paymentAccepted":"Credit Card, Debit Card, Mobile Payment","address":{"@type":"PostalAddress","streetAddress":"1440 52 St NE #180","addressLocality":"Calgary","addressRegion":"AB","postalCode":"T2A 4T8","addressCountry":"CA"},"geo":{"@type":"GeoCoordinates","latitude":51.06367,"longitude":-113.9561},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"19:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"17:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"10:00","closes":"15:00"}]}</script>
 <style>
 :root{--indigo:#27255F;--indigo2:#35338A;--sun:#F4C542;--lav:#ECEAF7;--ink:#17152B;--muted:#5C5A78;--line:#D9D6EE}
@@ -125,10 +125,182 @@ footer{padding:32px 0 56px;color:var(--muted);font-size:.9rem;display:flex;justi
  .bar a+a{background:var(--sun);color:var(--ink)}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.strip div{animation:none}.btn:hover{transform:none}}
+:root{--ink:#282a25;--muted:#686a63;--forest:#2d4038;--clay:#ad684d;--cream:#f8f6f1;--sage:#edf1eb;--line:#e4e3dc;--white:#fff}
+body{font:400 16px/1.65 "DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--cream)}
+:focus-visible{outline:3px solid #d6a47e;outline-offset:3px}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.12;letter-spacing:-.025em}
+.wrap{max-width:1160px;padding:0 28px}
+.top{background:var(--forest);color:var(--white);overflow:hidden}
+.top:before,.top:after{display:none}
+.top .wrap{position:relative;z-index:1}
+header{padding:22px 0;border-bottom:1px solid rgba(255,255,255,.16);gap:28px}
+.logo{font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:1.7rem;white-space:nowrap}
+nav{gap:30px}
+nav a{color:rgba(255,255,255,.78);transition:color .2s}
+nav a:hover{color:#fff}
+.btn{padding:12px 22px;border-radius:8px;font-weight:700;border:1px solid var(--clay);background:var(--clay);color:#fff;transition:background .2s,border-color .2s,transform .2s}
+.btn:hover{background:#96563f;border-color:#96563f;transform:translateY(-1px)}
+.btn.out{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn.out:hover{background:rgba(255,255,255,.1);border-color:#fff}
+.hero{grid-template-columns:1.15fr .85fr;gap:72px;padding:76px 0 88px;align-items:center}
+.pill{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.12);padding:7px 14px;color:rgba(255,255,255,.9)}
+.dot{background:#b6b9b1}
+.dot.on{background:#83c990;box-shadow:0 0 0 4px rgba(131,201,144,.18)}
+.hero h1{font-size:clamp(3.2rem,6.2vw,5.5rem);font-weight:700;max-width:12ch}
+.hero h1 em{color:#e4b59c}
+.hero p{font-size:1.08rem;max-width:42ch;margin:22px 0 28px;color:rgba(255,255,255,.78)}
+.card{background:var(--cream);border-radius:14px;padding:32px;box-shadow:0 18px 48px rgba(16,28,21,.14)}
+.big{font-family:"Playfair Display",Georgia,serif;font-size:4rem;color:var(--forest)}
+.stars{color:#b57a32;margin:8px 0 3px}
+.card p{font-size:.95rem;color:var(--muted)}
+.card hr{border-top:1px solid var(--line);margin:20px 0}
+.row{padding:5px 0;font-size:.92rem}
+section{padding:76px 0}
+h2{font-size:clamp(2.1rem,4vw,3.1rem);font-weight:700;margin-bottom:12px}
+.sub{max-width:54ch;margin:0 0 34px}
+.welcome{padding-bottom:76px}
+.wg{grid-template-columns:1.2fr 1fr 1fr;grid-template-rows:230px 230px;gap:14px}
+.wg figure{border-radius:12px;background:var(--sage)}
+.wg img{transition:transform .35s}
+.wg figure:hover img{transform:scale(1.035)}
+.wg figcaption{padding:38px 16px 14px;font-size:.94rem}
+.wg figure.hb figcaption{font-family:"Playfair Display",Georgia,serif;font-size:1.55rem;padding:55px 20px 18px}
+.svc{gap:16px}
+.s{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:25px;box-shadow:0 3px 14px rgba(40,42,37,.035)}
+.s:nth-child(2n){background:var(--white);border-color:var(--line)}
+.s h3{font-size:1.38rem;font-weight:600;margin-bottom:8px}
+.s p{font-size:.94rem}
+.s svg{width:30px;height:30px;margin-bottom:16px;stroke:var(--clay)}
+.lav{background:var(--sage)}
+.team{gap:16px}
+.p{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:25px}
+.av{width:58px;height:58px;background:var(--forest);color:#fff;font-family:"Playfair Display",Georgia,serif;font-size:1.65rem;margin-bottom:28px}
+.p h3{font-size:1.65rem}
+.p p{font-size:.94rem}
+.why{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.why div{padding:22px 20px 22px 0}
+.why b{font-family:"Playfair Display",Georgia,serif;font-size:1.3rem}
+.why span{font-size:.92rem}
+.tiny{font-size:.82rem;margin-top:16px}
+.chips{gap:12px}
+.chip{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:14px 16px;font-weight:500;font-size:.93rem}
+.chip i{width:32px;height:32px;background:var(--forest);color:#fff;font-size:.95rem}
+.hrs{gap:64px}
+td{padding:12px 10px;border-bottom:1px solid var(--line)}
+tr.today td{background:#e2e9df;font-weight:700}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{font-size:1rem}
+details p{margin:9px 0 0;font-size:.94rem}
+.visit{background:var(--forest);border-radius:14px;padding:48px}
+.visit p{color:rgba(255,255,255,.76)}
+.visit a.l{font-size:1.2rem;margin:6px 0}
+footer{padding:28px 0 42px;font-size:.86rem}
+@media(max-width:860px){
+ .hero,.visit,.hrs{grid-template-columns:1fr}
+ .hero{gap:36px;padding:58px 0 64px}
+ .hero h1{max-width:16ch}
+ .svc,.chips{grid-template-columns:repeat(2,1fr)}
+ .team{grid-template-columns:1fr}
+ .wg{grid-template-columns:1fr 1fr;grid-template-rows:220px;grid-auto-rows:170px}
+ .wg figure.hb{grid-column:1/-1;grid-row:auto}
+ .visit{padding:36px 30px}
+ section{padding:60px 0}
+ .welcome{padding-bottom:60px}
+ .av{margin-bottom:18px}
+ body{padding-bottom:calc(68px + env(safe-area-inset-bottom,0px))}
+ .bar{padding:9px 14px calc(9px + env(safe-area-inset-bottom,0px));background:rgba(248,246,241,.97);backdrop-filter:blur(10px)}
+ .bar a{padding:11px;border-radius:8px;background:var(--forest)}
+ .bar a+a{background:var(--clay);color:#fff}
+}
+@media(max-width:560px){
+ .wrap{padding:0 20px}
+ header{padding:17px 0}
+ .logo{font-size:1.48rem}
+ header>.btn{padding:10px 15px;font-size:.9rem}
+ .hero{padding:48px 0 52px}
+ .hero h1{font-size:clamp(2.8rem,13vw,4.1rem)}
+ .hero p{font-size:1rem}
+ .card{padding:24px}
+ .wg{grid-template-rows:210px 145px 145px;gap:10px}
+ .wg figure.hb{grid-column:1/-1;grid-row:auto}
+ .wg figcaption{font-size:.85rem;padding:30px 12px 10px}
+ .svc,.chips{grid-template-columns:1fr}
+ .why{grid-template-columns:1fr 1fr}
+ .why div{padding:18px 12px 18px 0}
+ .visit{padding:28px 22px}
+}
+.top{background:#fafaf8;color:#17152b}
+.top .wrap{max-width:none;width:100%;padding-left:clamp(24px,4vw,58px);padding-right:clamp(24px,4vw,58px)}
+.top header{min-height:78px;padding:16px 0;border:0}
+.top .logo{font-family:"DM Sans",system-ui,sans-serif;font-size:1.35rem;font-weight:800;color:#17152b}
+.top header nav{margin-right:auto;margin-left:20px}
+.top header nav a{color:#44465a;font-weight:600}
+.top header nav a:hover{color:#17152b}
+.top header>.btn{border-radius:999px;padding:10px 20px;background:#2467f2;border-color:#2467f2;font-size:.92rem}
+.top header>.btn:hover{background:#1558dc;border-color:#1558dc}
+.top .subnav{display:flex!important;align-items:center;gap:34px;height:66px;border-top:1px solid #ececf0;font-size:.92rem;color:#44465a}
+.top .subnav a{display:inline-block;text-decoration:none;font-weight:600;color:#44465a}
+.subnav a:hover{color:#2467f2}
+.top .hero{min-height:570px;grid-template-columns:minmax(420px,1fr) minmax(520px,1.05fr);gap:42px;padding:50px 0 40px;align-items:center}
+.top .pill{background:#f1f1ec;border:0;color:#55576a;padding:6px 12px;margin-bottom:20px}
+.top .dot{background:#aaa}
+.top .dot.on{background:#36b45c;box-shadow:0 0 0 4px rgba(54,180,92,.12)}
+.top .hero h1{font-family:"DM Sans",system-ui,sans-serif;font-size:clamp(3.5rem,5.6vw,5.9rem);line-height:.98;font-weight:800;letter-spacing:-.055em;color:#17152b;max-width:11ch}
+.top .hero h1 em{color:#17152b;font-weight:800}
+.top .hero p{color:#626478;font-size:1.08rem;max-width:36ch;margin:20px 0 26px}
+.top .btn{border-radius:999px;border:1px solid #2467f2;background:#2467f2;color:#fff;padding:13px 23px;font-size:.94rem}
+.top .btn.out{border-color:#dfe1e8;background:transparent;color:#17152b}
+.top .btn.out:hover{background:#fff;border-color:#cfd2da}
+.hero-gallery{height:470px;position:relative;overflow:hidden}
+.ad-card{position:absolute;width:238px;border:1px solid #ededf0;border-radius:12px;background:#fff;box-shadow:0 12px 34px rgba(28,30,45,.11);overflow:hidden}
+.ad-one{left:12%;top:48px;height:350px;z-index:2;transform:rotate(-1deg)}
+.ad-two{left:43%;top:92px;height:330px;z-index:3}
+.ad-three{right:-3%;top:20px;height:390px;z-index:1}
+.ad-brand{height:58px;padding:9px 12px;display:grid;grid-template-columns:34px 1fr;grid-template-rows:20px 16px;column-gap:8px;align-content:center}
+.brand-mark{grid-row:1/3;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#2467f2;color:#fff;font-size:.66rem;font-weight:800}
+.ad-brand b{font-size:.78rem;line-height:16px;align-self:end}
+.ad-brand small{font-size:.58rem;color:#777;font-weight:500}
+.ad-photo{height:236px;position:relative;display:flex;align-items:flex-end;padding:14px;overflow:hidden}
+.ad-photo:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,0) 50%,rgba(10,12,20,.28))}
+.ad-photo span{position:relative;z-index:1;color:#fff;font-family:"DM Sans",system-ui,sans-serif;font-size:.82rem;font-weight:800;background:rgba(20,22,35,.72);padding:5px 8px;border-radius:4px}
+.ad-photo-cuts{background:linear-gradient(135deg,#dce7e7,#a3bab5)}
+.ad-photo-cuts:after{content:"";position:absolute;width:170px;height:260px;left:34px;top:12px;border-radius:48% 48% 20px 20px;background:linear-gradient(145deg,#353944 0 46%,#c7a28a 47% 58%,#263b35 59%)}
+.ad-photo-colour{background:linear-gradient(145deg,#f2c4ae,#d58a75)}
+.ad-photo-colour:after{content:"";position:absolute;width:175px;height:215px;left:30px;bottom:-42px;border-radius:50% 50% 12px 12px;background:linear-gradient(145deg,#362920 0 58%,#dca58c 59%)}
+.ad-photo-waves{background:linear-gradient(145deg,#efe7df,#d5b89e)}
+.ad-photo-waves:after{content:"";position:absolute;width:170px;height:220px;right:-12px;bottom:-48px;border-radius:50% 50% 12px 12px;background:linear-gradient(145deg,#3a2520 0 60%,#c99d80 61%)}
+.ad-action{height:56px;padding:9px 12px;display:flex;justify-content:space-between;align-items:center;font-size:.68rem}
+.ad-action span{max-width:120px}
+.ad-action b{border:1px solid #dfe1e7;border-radius:5px;padding:5px 8px}
+@media(max-width:860px){
+ .top header nav{display:none}
+ .top .wrap{padding-left:22px;padding-right:22px}
+ .subnav{gap:22px;overflow-x:auto;height:58px}
+ .top .hero{min-height:auto;grid-template-columns:1fr;padding:44px 0 18px}
+ .top .hero h1{font-size:clamp(3.2rem,12vw,5.2rem)}
+ .hero-gallery{height:440px;width:min(620px,100%);margin:0 auto}
+ .ad-one{left:5%;top:44px}
+ .ad-two{left:38%;top:82px}
+ .ad-three{right:-8%;top:14px}
+}
+@media(max-width:560px){
+ .top header{min-height:68px}
+ .top header>.btn{padding:9px 13px;font-size:.82rem}
+ .subnav{gap:20px;font-size:.82rem}
+ .top .hero{padding-top:38px}
+ .top .hero h1{font-size:clamp(2.9rem,14vw,4.2rem)}
+ .top .hero p{font-size:.98rem}
+ .top .cta .btn{width:100%;text-align:center}
+ .hero-gallery{height:390px;margin-top:10px}
+ .ad-card{width:190px}
+ .ad-one{left:-2%;top:38px;height:320px}
+ .ad-two{left:29%;top:72px;height:300px}
+ .ad-three{right:-18%;top:12px;height:340px}
+ .ad-photo{height:208px}
+}
 </style>
 </head>
 <body>
-<div class="note">Design preview prepared for Hair Power. Not yet live.</div>
 <div class="top">
  <div class="wrap">
   <header>
@@ -136,30 +308,25 @@ footer{padding:32px 0 56px;color:var(--muted);font-size:.9rem;display:flex;justi
    <nav aria-label="Main"><a href="#services">Services</a><a href="#stylists">Stylists</a><a href="#hours">Hours</a><a href="#visit">Visit</a></nav>
    <a class="btn" href="tel:+14032723775">Call now</a>
   </header>
+   <nav class="subnav" aria-label="Explore"><a href="#welcome">Our salon</a><a href="#services">Services</a><a href="#stylists">Stylists</a><a href="#hours">Hours</a></nav>
   <div class="hero">
    <div>
-    <div class="pill"><span class="dot" id="dot"></span><span id="status">Open 7 days a week</span></div>
-    <h1>Great hair. Good people. <em>Fair prices.</em></h1>
-    <p>A friendly, lively salon for everyone in northeast Calgary. Cuts, colour, perms and straightening, seven days a week.</p>
+     <div class="pill"><span class="dot" id="dot"></span><span id="status">Open 7 days a week</span></div>
+     <h1>Great hair starts <em>here.</em></h1>
+     <p>Friendly cuts, colour and styling for everyone in northeast Calgary.</p>
     <div class="cta">
      <a class="btn" href="tel:+14032723775">Call (403) 272-3775</a>
      <a class="btn out" href="https://www.google.com/maps/search/?api=1&query=Hair+Power+1440+52+St+NE+%23180+Calgary" target="_blank" rel="noopener">Get directions</a>
     </div>
    </div>
-   <div class="card">
-    <div class="big">4.8</div>
-    <div class="stars" aria-hidden="true">★★★★★</div>
-    <p>From 560+ Google reviews</p>
-    <hr>
-    <div class="row"><span>Where</span><b>TransCanada Centre, 52 St NE</b></div>
-    <div class="row"><span>Suite</span><b>#180</b></div>
-    <div class="row"><span>Phone</span><b>(403) 272-3775</b></div>
+    <div class="hero-gallery" aria-label="Hair Power services">
+     <div class="ad-card ad-one"><div class="ad-brand"><span class="brand-mark">HP</span><b>Hair Power</b><small>Sponsored</small></div><div class="ad-photo ad-photo-cuts"><span>Fresh cuts</span></div><div class="ad-action"><span>Hair Power</span><b>Call now</b></div></div>
+     <div class="ad-card ad-two"><div class="ad-brand"><span class="brand-mark">HP</span><b>Hair Power</b><small>Sponsored</small></div><div class="ad-photo ad-photo-colour"><span>Colour &amp; care</span></div><div class="ad-action"><span>Find your style</span><b>View</b></div></div>
+     <div class="ad-card ad-three"><div class="ad-brand"><span class="brand-mark">HP</span><b>Hair Power</b><small>Sponsored</small></div><div class="ad-photo ad-photo-waves"><span>For every style</span></div><div class="ad-action"><span>Everyone welcome</span><b>Visit</b></div></div>
    </div>
   </div>
  </div>
 </div>
-
-<div class="strip" aria-hidden="true"><div>CUTS ✦ COLOUR ✦ HIGHLIGHTS ✦ PERMS ✦ STRAIGHTENING ✦ BLOWOUTS ✦ UPDOS ✦ CUTS ✦ COLOUR ✦ HIGHLIGHTS ✦ PERMS ✦ STRAIGHTENING ✦ BLOWOUTS ✦ UPDOS ✦ CUTS ✦ COLOUR ✦ HIGHLIGHTS ✦ PERMS ✦ STRAIGHTENING ✦ BLOWOUTS ✦ UPDOS ✦ CUTS ✦ COLOUR ✦ HIGHLIGHTS ✦ PERMS ✦ STRAIGHTENING ✦ BLOWOUTS ✦ UPDOS ✦&nbsp;</div></div>
 
 <main>
  <section class="welcome" id="welcome">
@@ -167,11 +334,11 @@ footer{padding:32px 0 56px;color:var(--muted);font-size:.9rem;display:flex;justi
    <h2>Everyone is welcome here</h2>
    <p class="sub">Whatever your hair, whatever your style, there is a chair for you.</p>
    <div class="wg">
-    <figure class="hb"><img src="images/together-1.jpg" alt="Colourful raised hands spelling together" onerror="this.parentNode.remove()"><figcaption>Together</figcaption></figure>
-    <figure><img src="images/together-2.jpg" alt="Friends with every hair colour and texture holding hands" onerror="this.parentNode.remove()"><figcaption>Every hair type</figcaption></figure>
-    <figure><img src="images/together-3.jpg" alt="Friends laughing and taking selfies" onerror="this.parentNode.remove()"><figcaption>Good times, good hair</figcaption></figure>
-    <figure><img src="images/together-4.jpg" alt="Woman in a wheelchair with a styled updo" style="object-position:50% 15%" onerror="this.parentNode.remove()"><figcaption>Style for everyone</figcaption></figure>
-    <figure><img src="images/together-5.jpg" alt="Stylist giving a high five to a child in a wheelchair" onerror="this.parentNode.remove()"><figcaption>A friendly welcome</figcaption></figure>
+    <figure class="hb"><img src="images/together.jpg" alt="Colourful raised hands spelling together" onerror="this.parentNode.remove()"><figcaption>Together</figcaption></figure>
+    <figure><img src="images/selfie.jpg" alt="Friends of different ages and backgrounds taking selfies together" onerror="this.parentNode.remove()"><figcaption>A place for everyone</figcaption></figure>
+    <figure><img src="images/kids.jpg" alt="Children spending time together outdoors" onerror="this.parentNode.remove()"><figcaption>For every generation</figcaption></figure>
+    <figure><img src="images/model.jpg" alt="Woman in a wheelchair with a styled updo" style="object-position:50% 15%" onerror="this.parentNode.remove()"><figcaption>Style for everyone</figcaption></figure>
+    <figure><img src="images/wheelchair.jpg" alt="Stylist giving a high five to a child in a wheelchair" onerror="this.parentNode.remove()"><figcaption>A friendly welcome</figcaption></figure>
    </div>
    <p class="tiny">Images for illustration. Stock photography via Dreamstime.</p>
   </div>
@@ -188,21 +355,6 @@ footer{padding:32px 0 56px;color:var(--muted);font-size:.9rem;display:flex;justi
     <div class="s"><svg viewBox="0 0 24 24"><path d="M7 3v18M12 3v18M17 3v18"/></svg><h3>Straightening</h3><p>Smooth, sleek, straight hair. Talk to your stylist about what is right for your hair.</p></div>
     <div class="s"><svg viewBox="0 0 24 24"><path d="M3 9c3-3 6 3 9 0s6 3 9 0M3 15c3-3 6 3 9 0s6 3 9 0"/></svg><h3>Blowouts and updos</h3><p>A polished finish for work, weddings, grads or a night out.</p></div>
     <div class="s"><svg viewBox="0 0 24 24"><path d="M4 4c4 1 5 6 8 8M20 4c-4 1-5 6-8 8M12 12v8"/></svg><h3>Bangs and shaping</h3><p>Curtain bangs and face-framing cuts, done to suit you.</p></div>
-   </div>
-  </div>
- </section>
-
- <section class="lav" id="gallery">
-  <div class="wrap">
-   <h2>The look</h2>
-   <p class="sub">Real results from our chairs. Photos shared with permission.</p>
-   <div class="gal">
-    <figure class="g"><img src="images/hair-1.jpg" alt="Haircut at Hair Power" loading="lazy" onerror="this.remove()"><figcaption>Cuts</figcaption></figure>
-    <figure class="g"><img src="images/hair-2.jpg" alt="Colour and highlights at Hair Power" loading="lazy" onerror="this.remove()"><figcaption>Colour</figcaption></figure>
-    <figure class="g"><img src="images/hair-3.jpg" alt="Perm at Hair Power" loading="lazy" onerror="this.remove()"><figcaption>Perms</figcaption></figure>
-    <figure class="g"><img src="images/hair-4.jpg" alt="Straightening at Hair Power" loading="lazy" onerror="this.remove()"><figcaption>Straightening</figcaption></figure>
-    <figure class="g"><img src="images/hair-5.jpg" alt="Updo at Hair Power" loading="lazy" onerror="this.remove()"><figcaption>Updos</figcaption></figure>
-    <figure class="g"><img src="images/hair-6.jpg" alt="Hair Power salon" loading="lazy" onerror="this.remove()"><figcaption>The salon</figcaption></figure>
    </div>
   </div>
  </section>
@@ -295,7 +447,7 @@ footer{padding:32px 0 56px;color:var(--muted);font-size:.9rem;display:flex;justi
  </section>
 </main>
 
-<div class="wrap"><footer><span>© 2026 Hair Power, Calgary</span><span>Design preview by Quadrix Digital Studios. Stock photos: Dreamstime.</span></footer></div>
+<div class="wrap"><footer><span>© 2026 Hair Power, Calgary</span><span>Illustrative stock photos via Dreamstime.</span></footer></div>
 <div class="bar"><a href="tel:+14032723775">Call</a><a href="https://www.google.com/maps/search/?api=1&query=Hair+Power+1440+52+St+NE+%23180+Calgary" target="_blank" rel="noopener">Directions</a></div>
 
 <script>

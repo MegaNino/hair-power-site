@@ -262,13 +262,14 @@ footer{padding:28px 0 42px;font-size:.86rem}
 .ad-brand small{font-size:.58rem;color:#777;font-weight:500}
 .ad-photo{height:236px;position:relative;display:flex;align-items:flex-end;padding:14px;overflow:hidden}
 .ad-photo:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,0) 50%,rgba(10,12,20,.28))}
+.ad-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.ad-photo-cuts img{object-position:50% 42%}
+.ad-photo-colour img{object-position:50% 38%}
+.ad-photo-waves img{object-position:50% 36%}
 .ad-photo span{position:relative;z-index:1;color:#fff;font-family:"DM Sans",system-ui,sans-serif;font-size:.82rem;font-weight:800;background:rgba(20,22,35,.72);padding:5px 8px;border-radius:4px}
 .ad-photo-cuts{background:linear-gradient(135deg,#dce7e7,#a3bab5)}
-.ad-photo-cuts:after{content:"";position:absolute;width:170px;height:260px;left:34px;top:12px;border-radius:48% 48% 20px 20px;background:linear-gradient(145deg,#353944 0 46%,#c7a28a 47% 58%,#263b35 59%)}
 .ad-photo-colour{background:linear-gradient(145deg,#f2c4ae,#d58a75)}
-.ad-photo-colour:after{content:"";position:absolute;width:175px;height:215px;left:30px;bottom:-42px;border-radius:50% 50% 12px 12px;background:linear-gradient(145deg,#362920 0 58%,#dca58c 59%)}
 .ad-photo-waves{background:linear-gradient(145deg,#efe7df,#d5b89e)}
-.ad-photo-waves:after{content:"";position:absolute;width:170px;height:220px;right:-12px;bottom:-48px;border-radius:50% 50% 12px 12px;background:linear-gradient(145deg,#3a2520 0 60%,#c99d80 61%)}
 .ad-action{height:56px;padding:9px 12px;display:flex;justify-content:space-between;align-items:center;font-size:.68rem}
 .ad-action span{max-width:120px}
 .ad-action b{border:1px solid #dfe1e7;border-radius:5px;padding:5px 8px}
@@ -320,9 +321,9 @@ footer{padding:28px 0 42px;font-size:.86rem}
     </div>
    </div>
     <div class="hero-gallery" aria-label="Hair Power services">
-     <div class="ad-card ad-one"><div class="ad-brand"><span class="brand-mark">HP</span><b>Hair Power</b><small>Sponsored</small></div><div class="ad-photo ad-photo-cuts"><span>Fresh cuts</span></div><div class="ad-action"><span>Hair Power</span><b>Call now</b></div></div>
-     <div class="ad-card ad-two"><div class="ad-brand"><span class="brand-mark">HP</span><b>Hair Power</b><small>Sponsored</small></div><div class="ad-photo ad-photo-colour"><span>Colour &amp; care</span></div><div class="ad-action"><span>Find your style</span><b>View</b></div></div>
-     <div class="ad-card ad-three"><div class="ad-brand"><span class="brand-mark">HP</span><b>Hair Power</b><small>Sponsored</small></div><div class="ad-photo ad-photo-waves"><span>For every style</span></div><div class="ad-action"><span>Everyone welcome</span><b>Visit</b></div></div>
+     <div class="ad-card ad-one"><div class="ad-brand"><span class="brand-mark">HP</span><b>Hair Power</b><small>Sponsored</small></div><div class="ad-photo ad-photo-cuts"><img src="images/fresh cuts.jpg" alt="Child with a fresh haircut"><span>Fresh cuts</span></div><div class="ad-action"><span>Hair Power</span><b>Call now</b></div></div>
+     <div class="ad-card ad-two"><div class="ad-brand"><span class="brand-mark">HP</span><b>Hair Power</b><small>Sponsored</small></div><div class="ad-photo ad-photo-colour"><img src="images/Colour and care.jpg" alt="Woman showing her styled hair"><span>Colour &amp; care</span></div><div class="ad-action"><span>Find your style</span><b>View</b></div></div>
+     <div class="ad-card ad-three"><div class="ad-brand"><span class="brand-mark">HP</span><b>Hair Power</b><small>Sponsored</small></div><div class="ad-photo ad-photo-waves"><img src="images/man coloured hair.jpg" alt="Man with newly styled hair"><span>For every style</span></div><div class="ad-action"><span>Everyone welcome</span><b>Visit</b></div></div>
    </div>
   </div>
  </div>
